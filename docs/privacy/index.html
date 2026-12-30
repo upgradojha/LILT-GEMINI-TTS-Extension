@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy · Lilt — Gemini Reader</title>
+<style>
+:root{color-scheme:light dark;--paper:#fffcf6;--ink:#20201e;--s:#5e5951;--line:#dbd6ce;--tone:#a53724;--pale:#f8eddf}
+@media(prefers-color-scheme:dark){:root{--paper:#1e1e1c;--ink:#fff9ef;--s:#ccc5bb;--line:#504d47;--tone:#ff997f;--pale:#2a2926}}
+*{box-sizing:border-box}body{margin:auto;max-width:69rem;padding:0 6vw 4rem;background:var(--paper);color:var(--ink);font:1.0625rem/1.7 system-ui,sans-serif}
+header{display:flex;gap:.7rem;align-items:center;border-bottom:1px solid var(--line);padding:1.4rem 0;font-weight:750;font-size:1.3rem;letter-spacing:-.04em}
+header span{font-size:.92rem;margin-left:auto;color:var(--s);font-weight:500;letter-spacing:0}
+main{max-width:45rem;margin:clamp(2rem,7vw,5rem) auto 0}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.1;letter-spacing:-.035em}h1{font-size:clamp(2.8rem,8vw,5.5rem);margin:.25em 0}
+h2{font-size:clamp(1.7rem,4vw,2.25rem);margin:1.35em 0 .5em}p{margin:0 0 1rem}
+small,footer{color:var(--s);font:500 .92rem/1.55 system-ui}a{color:var(--tone);text-underline-offset:.18em}aside{padding:1.3rem 1.5rem;border-radius:1rem;background:var(--pale);margin:1.75rem 0}
+footer{border-top:1px solid var(--line);padding-top:1.6rem;margin-top:3rem}
+</style></head><body>
+<header><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect fill="#ff603e" width="36" height="36" rx="11"/><path d="M7 16v4m5-9v14m6-19v24m6-17v10m5-7v4" stroke="#211713" stroke-width="2.6" stroke-linecap="round"/></svg>Lilt <span>Gemini Reader for Chrome</span></header>
+<main><small>Effective 29 December 2026</small>
+<h1>Privacy policy</h1>
+<aside>Highlighting works locally. When you generate speech, Lilt sends the reading text to Google. When you use Gemini Transcribe, it sends the audio to Google. You can review the text and choose local timing before you start.</aside>
+<h2>Reading a page</h2>
+<p>When you open Lilt, the extension reads the page title, site, visible article, selected text or conversation to let you choose what to read. It can make small local previews of images already loaded on the page. The reader passes this content through Chrome session storage. The side panel can keep the latest capture for that window.</p>
+<p>The optional pin feature requests access to HTTP and HTTPS websites to display your current reading in other tabs in the same window. You can unpin or revoke site access in Chrome. Listing installed fonts also requires optional permission. Font choices and visual preferences stay in your Chrome profile.</p>
+<h2>Speech and recording</h2>
+<p>For speech generation, Lilt sends the chosen text, voice, speaker labels and style instructions directly to Google's Gemini API. Optional precise timing sends generated, imported or recorded audio for transcription. A live recording can be sent for transcription as soon as recording ends, before you confirm the final save. Discarding a take cannot undo a request.</p>
+<p>Record captures audio playing in the chosen Gemini tab, including other sounds from that tab. It does not request your microphone or camera. Muting the recording monitor changes what you hear while capture continues. Gemini's own Listen control operates under Google's service terms.</p>
+<p>Lilt requests that Google turn off interaction storage. Google handles the requests under its own policies and applicable account terms. Read the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Lilt has no developer-operated server for your reading data, advertising or analytics.</p>
+<h2>Your API key</h2>
+<p>The key authenticates your API requests to Google. By default it stays in Chrome session storage. If you enable Remember, Lilt saves it in extension-local storage in this Chrome profile, without additional encryption. Anyone with access to the profile may be able to retrieve it. To remove it, clear the key in Settings and save. Revoke compromised keys with Google.</p>
+<h2>Local storage and deletion</h2>
+<p>Depending on your settings, Chrome's local database keeps reading text, audio, subtitles, transcripts, corrections, bookmarks, recovery drafts and an optional folder handle. Drafts may be written during capture to protect interrupted recordings. The optional Chrome reading voice uses a temporary local recording, set to expire after 30 minutes.</p>
+<p>Remove readings or unfinished drafts from History. Removing one reading may leave reusable audio and timing data. Use Delete local audio in Settings to clear that cache. Chrome may also remove local data when you uninstall the extension. Files you download or export to a folder remain there until you delete them yourself.</p>
+<footer>Questions about your data? Use the developer support contact on the Lilt — Gemini Reader listing or the channel that supplied your copy. Please keep API keys and private recordings out of support messages.</footer>
+</main></body></html>
